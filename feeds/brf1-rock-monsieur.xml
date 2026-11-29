@@ -8,12 +8,22 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>de</language>
-    <lastBuildDate>Wed, 25 Nov 2026 05:09:14 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:00:32 +0000</lastBuildDate>
     <itunes:author>BRF1</itunes:author>
     <itunes:category text="Music"/>
     <itunes:image href="https://1.brf.be/wp-content/uploads/sites/2/2021/05/rockmonsieur_motiv-1420x968.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Rock Monsieur präsentiert Musik vom Tellerrand: schräg gebürstet oder melancholisch offen getragen, düster treibend oder gepflegt verzweifelnd, geschüttelt und gerührt. Jede Woche neue Alben, alter Kram und andere potentielle Ohrschmeichler. Der BRF1-Grenzpendler zwischen Alternative, Post, Indie, Experimental und allem, was ihm sonst noch so über den Weg läuft. Immer mit wachsamem Blick auf die belgische Musikszene. Moderation: Volker Krings, Roger Pint. Donnerstag, 20 - 21 Uhr.</itunes:summary>
+    <item>
+      <title>Rock Monsieur - 26. November</title>
+      <link>https://1.brf.be/sendungen/rock-monsieur/1232908/</link>
+      <description>Mit Volker Krings.</description>
+      <content:encoded>&lt;p&gt;Hinter Puma Blue steckt der gebürtige Londoner Jacob Allen. Sein drittes Album &amp;quot;Croak Dream&amp;quot; ist im Februar erschienen. Jetzt gibt es eine Deluxe-Ausgabe mit einigen Live-Tracks. Sein Sound ist von Massive Attack und Portishead inspiriert. Dazu gibt es ein bisschen Radiohead im Gesang und dezente Jungle-Beats.&lt;/p&gt;&lt;p&gt;Anders Trentemøller gilt seit 20 Jahren als einer der großen Elektronik-Produzenten Dänemarks. Sein achtes Album &amp;quot;Trentemøller&amp;quot; ist seit zwei Wochen raus. Zum ersten Mal in seiner Karriere gibt es auf jedem Track Gesang, mit Gästen wie Sune Rose Wagner von den Raveonettes, Anika, Sakura und der Dänin Emma Acs, die auch in seiner Live-Band steht. Neu ist auch der Sound des Albums: Shoegaze mit richtig lauten Gitarrenwänden.&lt;/p&gt;&lt;p&gt;Außerdem Musik von Delivery, Eosine, Sorry, The Body &amp;amp; Cel Genesis, bdrmm und Michael Kiwanuka.&lt;/p&gt;&lt;p&gt;Volker Krings&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://1.brf.be/sendungen/rock-monsieur/1232908/</guid>
+      <enclosure url="https://streaming2.brf.be/audio/2026/48/15cc440125f9ac17cc203611ae1a8bb1.mp3" length="56099303" type="audio/mpeg"/>
+      <pubDate>Thu, 26 Nov 2026 21:00:00 +0100</pubDate>
+      <itunes:image href="https://1.brf.be/wp-content/uploads/sites/2/2026/11/whisperinglivhamilton-600x400.jpg"/>
+    </item>
     <item>
       <title>Rock Monsieur 19. November</title>
       <link>https://1.brf.be/sendungen/rock-monsieur/1232186/</link>
@@ -32,7 +42,7 @@
       <guid isPermaLink="false">https://1.brf.be/sendungen/rock-monsieur/1231559/</guid>
       <enclosure url="https://streaming2.brf.be/audio/2026/46/37a8adab704c6401bd0ebbf43e3aeea4.mp3" length="55981809" type="audio/mpeg"/>
       <pubDate>Thu, 12 Nov 2026 21:00:00 +0100</pubDate>
-      <itunes:image href="https://1.brf.be/wp-content/uploads/sites/2/2026/11/radio-free-alice-1imogene-barron-600x400.jpg"/>
+      <itunes:image href="https://1.brf.be/wp-content/uploads/sites/2/2026/11/radio-free-alice-1imogene-barron-540x360.jpg"/>
     </item>
     <item>
       <title>Rock Monsieur - 5. November</title>

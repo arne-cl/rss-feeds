@@ -8,12 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>de</language>
-    <lastBuildDate>Wed, 25 Nov 2026 05:09:12 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:00:30 +0000</lastBuildDate>
     <itunes:author>rbb24</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://www.rbb-online.de/content/dam/rbb/rbb/fernsehen/kowalski_und_schmidt/2020/07_2020/KOW_KOW-Making-of-Polen-update-uv_47702376__10-00-53-14.jpg.jpg/size=1280x720.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Polen Update: aktuelle Nachrichten und Trends aus dem Nachbarland – die Videos der rbb|24-Reihe.</itunes:summary>
+    <item>
+      <title>Polen setzt auf Windkraft</title>
+      <link>https://www.rbb24.de/panorama/av/av24/video-brandenburg-polen-update-windkraft-offshore-windrad.html</link>
+      <description>21 Hektar mehr Polen im Danziger Hafen - aufgeschüttet aus 3,5 Millionen Tonnen Sand. Die Fläche ist als Drehscheibe für Offshore-Windkraft geplant, von hier aus werden neue Windparks in der Ostsee gebaut und betrieben. In drei Jahren will das Land die Hälfte seines Stroms aus regenerativen Energien gewinnen.</description>
+      <guid isPermaLink="false">https://www.rbb24.de/panorama/av/av24/video-brandenburg-polen-update-windkraft-offshore-windrad.html</guid>
+      <enclosure url="https://rbb-progressive.ard-mcdn.de/content/38/46/3846a8fc-523c-49e2-a5b2-bdfc8ba5a31b/3846a8fc-523c-49e2-a5b2-bdfc8ba5a31b_9zu16-sm1280.mp4" length="14700250" type="video/mp4"/>
+      <pubDate>Fri, 27 Nov 2026 20:52:29 +0100</pubDate>
+      <itunes:image href="https://www.rbb-online.de/content/dam/rbb/rbb/rbb24/2026/2026_11/sonstiges/windkraft_polen.jpg.jpg/size=1280x720.jpg"/>
+    </item>
     <item>
       <title>Tödliche Attacke in Krakau: Verschärfung der Waffengesetze?</title>
       <link>https://www.rbb24.de/panorama/av/av24/video-polen-update-attacke-krakau-waffengesetze-verschaerfung.html</link>
