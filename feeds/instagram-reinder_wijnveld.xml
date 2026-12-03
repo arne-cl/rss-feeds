@@ -11,7 +11,51 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:34:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:18:20 +0000</lastBuildDate>
+    <item>
+      <title>Feed build failed</title>
+      <link>https://www.instagram.com/reinder_wijnveld/</link>
+      <description>Failed to perform, curl: (6) Could not resolve host: r.jina.ai. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.</description>
+      <content:encoded>&lt;p&gt;The last feed update failed; the items below are the most recent entries known.&lt;/p&gt;
+&lt;pre&gt;Traceback (most recent call last):
+  File "/home/arne/repos/rss-feeds/.venv/lib/python3.12/site-packages/curl_cffi/requests/session.py", line 827, in _request_once
+    c.perform()
+  File "/home/arne/repos/rss-feeds/.venv/lib/python3.12/site-packages/curl_cffi/curl.py", line 594, in perform
+    self._check_error(ret, "perform")
+  File "/home/arne/repos/rss-feeds/.venv/lib/python3.12/site-packages/curl_cffi/curl.py", line 320, in _check_error
+    raise error
+curl_cffi.curl.CurlError: Failed to perform, curl: (6) Could not resolve host: r.jina.ai. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/arne/repos/rss-feeds/scripts/build_instagram_feed.py", line 622, in main
+    page, source = common.fetch_page(url, "INSTAGRAM_PROFILE_HTML")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/arne/repos/rss-feeds/scripts/common.py", line 90, in fetch_page
+    return fetch_jina(url), "jina"
+           ^^^^^^^^^^^^^^^
+  File "/home/arne/repos/rss-feeds/scripts/common.py", line 61, in fetch_jina
+    raise last_exc
+  File "/home/arne/repos/rss-feeds/scripts/common.py", line 53, in fetch_jina
+    r = creq.get(f"https://r.jina.ai/{url}", headers=headers, timeout=60)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/arne/repos/rss-feeds/.venv/lib/python3.12/site-packages/curl_cffi/requests/__init__.py", line 153, in get
+    return request(method="GET", url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/arne/repos/rss-feeds/.venv/lib/python3.12/site-packages/curl_cffi/requests/__init__.py", line 145, in request
+    return s.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/arne/repos/rss-feeds/.venv/lib/python3.12/site-packages/curl_cffi/requests/session.py", line 900, in request
+    return self._request_once(
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/arne/repos/rss-feeds/.venv/lib/python3.12/site-packages/curl_cffi/requests/session.py", line 834, in _request_once
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.DNSError: Failed to perform, curl: (6) Could not resolve host: r.jina.ai. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+&lt;/pre&gt;</content:encoded>
+      <guid isPermaLink="false">https://www.instagram.com/reinder_wijnveld/#build-status</guid>
+      <pubDate>Thu, 03 Dec 2026 12:18:20 +0000</pubDate>
+    </item>
     <item>
       <title>⁣</title>
       <link>https://www.instagram.com/p/Dd4pC49iq_s/</link>
