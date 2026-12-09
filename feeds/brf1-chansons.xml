@@ -8,12 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>de</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:46:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:03:58 +0000</lastBuildDate>
     <itunes:author>BRF1</itunes:author>
     <itunes:category text="Music"/>
     <itunes:image href="https://1.brf.be/wp-content/uploads/sites/2/2015/06/CLF-1420x968.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Eine Sendung, die, wenn es sie nicht schon seit über 30 Jahren geben würde, für Ostbelgien erfunden werden müsste. Am Schnittpunkt der Kulturen stellt der BRF französische Chansons, deutschsprachige Lieder und internationale Folk- und Worldmusic vor. Montag, 20 - 21 Uhr.</itunes:summary>
+    <item>
+      <title>Chansons, Lieder und Folk: Soak - Zarte Echos der Zwangsstille</title>
+      <link>https://1.brf.be/sendungen/chansons/1233822/</link>
+      <description>Eine Autoimmunerkrankung raubte Bridie Monds-Watson alias Soak zeitweise die Singstimme. Mit "Decembers" meldet sich der nordirische Songwriter-Nachwuchs nun nach vier Jahren Pause zurück - und verwandelt Abschiede, Ortswechsel und das Wiedersehen in fein gezeichneten Indie-Folk.</description>
+      <content:encoded>&lt;p&gt;Als Bridie Monds-Watson 2015 unter dem Namen Soak das Debüt &amp;quot;Before We Forgot How to Dream&amp;quot; veröffentlichte, galt das nordirische Talent sofort als Zukunft des britischen Indie-Folk. Nach dem dritten Album im Jahr 2022 folgte jedoch ein tiefer Einschnitt: Durch eine Autoimmunerkrankung verlor die aus Derry stammende musikschaffende Persönlichkeit die Stimme, zeitweise stand die gesamte Karriere auf der Kippe. Erst nach einer langwierigen Stimmtherapie kehrte der Gesang zurück. Während der erzwungenen Pause entstanden jedoch weiter Melodien und Texte - stille Bestandsaufnahmen von Veränderung, Erinnerung und Neubeginn.&lt;/p&gt;&lt;p&gt;Auf dem nun erschienenen vierten Studioalbum &amp;quot;Decembers&amp;quot; klingen Soak spürbar zurückgenommener als auf früheren Platten, setzen dafür auf eine umso feinere Instrumentierung. Schon der melancholisch pulsierende Titeltrack &amp;quot;Decembers&amp;quot; beschreibt die Rückkehr in die alte Heimat über die Feiertage und das Staunen darüber, wie sehr sich Vertraute binnen eines Jahres verändert haben. Im akustischen &amp;quot;Minus 3&amp;quot; verwandelt sich das tiefgefrorene Dublin zur Kulisse für eine Winterminiatur über Orientierungslosigkeit und die unerwartete Freiheit, die im Sich-Verirren liegen kann. Auch andere Orte dieser Genesungsphase prägen die neun Songs: Im mit warmen Klavierakkorden und einem Hauch Country-Gitarre unterlegten &amp;quot;Woodstock&amp;quot; sinnieren Soak über den Wunsch, dem Alltag zu entfliehen, während &amp;quot;Transmitter Park&amp;quot; einen einsamen, befreienden Moment in New York festhält.&lt;/p&gt;&lt;p&gt;Das Album überzeugt mit bemerkenswerter Geschlossenheit. Die leicht heisere Stimme steht ganz im Zentrum, getragen von behutsam gesetzten Klavier-, Streicher- und Gitarren-Akzenten. Wenn das Schlussstück &amp;quot;Closing Down&amp;quot; mit dem leisen Einsatz einer Fiddle und dem beharrlichen Satz &amp;quot;I’m not ready to leave&amp;quot; ausklingt, wird &amp;quot;Decembers&amp;quot; zur unsentimentalen Selbstbehauptung - ein Werk über das Weitermachen nach dem sicher geglaubten Ende.&lt;/p&gt;&lt;p&gt;&amp;quot;Decembers&amp;quot; von Soak ist erschienen am 4. Dezember bei Rough Trade Records&lt;/p&gt;&lt;p&gt;Maaru Will&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://1.brf.be/sendungen/chansons/1233822/</guid>
+      <enclosure url="https://streaming2.brf.be/audio/2026/50/27a7670c2240692dab5244a420beba43.mp3" length="56104598" type="audio/mpeg"/>
+      <pubDate>Mon, 07 Dec 2026 21:00:00 +0100</pubDate>
+    </item>
     <item>
       <title>Chansons, Lieder und Folk: Siân Pottok - Mit der Kamele N’Goni zwischen Belgien, Kongo und Paris</title>
       <link>https://1.brf.be/sendungen/chansons/1233180/</link>
@@ -32,7 +41,7 @@
       <guid isPermaLink="false">https://1.brf.be/sendungen/chansons/1232606/</guid>
       <enclosure url="https://streaming2.brf.be/audio/2026/48/7b799edce3f98f214dc9f96cbabf742c.mp3" length="56068646" type="audio/mpeg"/>
       <pubDate>Mon, 23 Nov 2026 21:00:00 +0100</pubDate>
-      <itunes:image href="https://1.brf.be/wp-content/uploads/sites/2/2026/11/jbalamopress3580westenbergfinv4gr-531x400.jpg"/>
+      <itunes:image href="https://1.brf.be/wp-content/uploads/sites/2/2026/11/jbalamopress3580westenbergfinv4gr-478x360.jpg"/>
     </item>
     <item>
       <title>Chansons, Lieder und Folk: Belle Affaire - Ein Luzerner Schlagzeuger bespielt das französische Chanson</title>
@@ -51,7 +60,7 @@
       <guid isPermaLink="false">https://1.brf.be/sendungen/chansons/1231378/</guid>
       <enclosure url="https://streaming2.brf.be/audio/2026/46/32c3e97357c66154a0f78027f37155d3.mp3" length="56240757" type="audio/mpeg"/>
       <pubDate>Mon, 09 Nov 2026 21:00:00 +0100</pubDate>
-      <itunes:image href="https://1.brf.be/wp-content/uploads/sites/2/2021/05/MarkusWill2_ThierryCornelyBRF-540x360.jpg"/>
+      <itunes:image href="https://1.brf.be/wp-content/uploads/sites/2/2026/11/jflf-press-shot-3credit-klara-weiss-541x360.jpg"/>
     </item>
     <item>
       <title>Chansons, Lieder und Folk: Bluai - weniger Folk, mehr Grunge</title>
