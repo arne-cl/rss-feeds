@@ -8,12 +8,22 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>de</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:03:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:41:15 +0000</lastBuildDate>
     <itunes:author>BRF1</itunes:author>
     <itunes:category text="Music"/>
     <itunes:image href="https://1.brf.be/wp-content/uploads/sites/2/2021/05/rockmonsieur_motiv-1420x968.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Rock Monsieur präsentiert Musik vom Tellerrand: schräg gebürstet oder melancholisch offen getragen, düster treibend oder gepflegt verzweifelnd, geschüttelt und gerührt. Jede Woche neue Alben, alter Kram und andere potentielle Ohrschmeichler. Der BRF1-Grenzpendler zwischen Alternative, Post, Indie, Experimental und allem, was ihm sonst noch so über den Weg läuft. Immer mit wachsamem Blick auf die belgische Musikszene. Moderation: Volker Krings, Roger Pint. Donnerstag, 20 - 21 Uhr.</itunes:summary>
+    <item>
+      <title>Rock Monsieur - 10. Dezember</title>
+      <link>https://1.brf.be/sendungen/rock-monsieur/1233956/</link>
+      <description>Mit Volker Krings</description>
+      <content:encoded>&lt;p&gt;Heute mit dem ersten Teil der Best-of-2026 Sendungen.&lt;/p&gt;&lt;p&gt;Ein Wiederhören gibt es mit Fontaines DC, Piss (Foto), Protomartyr, Dry Cleaning, Beck, Boards of Canada und vielen anderen.&lt;/p&gt;&lt;p&gt;Volker Krings&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://1.brf.be/sendungen/rock-monsieur/1233956/</guid>
+      <enclosure url="https://streaming2.brf.be/audio/2026/50/9370f42780267fbb485c79dbecee34f3.mp3" length="55599751" type="audio/mpeg"/>
+      <pubDate>Thu, 10 Dec 2026 21:00:00 +0100</pubDate>
+      <itunes:image href="https://1.brf.be/wp-content/uploads/sites/2/2026/10/pissgracegrignon-600x400.jpg"/>
+    </item>
     <item>
       <title>Rock Monsieur - 3. Dezember</title>
       <link>https://1.brf.be/sendungen/rock-monsieur/1233536/</link>
@@ -31,7 +41,7 @@
       <guid isPermaLink="false">https://1.brf.be/sendungen/rock-monsieur/1232908/</guid>
       <enclosure url="https://streaming2.brf.be/audio/2026/48/15cc440125f9ac17cc203611ae1a8bb1.mp3" length="56099303" type="audio/mpeg"/>
       <pubDate>Thu, 26 Nov 2026 21:00:00 +0100</pubDate>
-      <itunes:image href="https://1.brf.be/wp-content/uploads/sites/2/2026/11/whisperinglivhamilton-600x400.jpg"/>
+      <itunes:image href="https://1.brf.be/wp-content/uploads/sites/2/2026/11/whisperinglivhamilton-540x360.jpg"/>
     </item>
     <item>
       <title>Rock Monsieur 19. November</title>
