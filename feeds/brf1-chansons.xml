@@ -8,12 +8,22 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>de</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:35:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:54:18 +0000</lastBuildDate>
     <itunes:author>BRF1</itunes:author>
     <itunes:category text="Music"/>
     <itunes:image href="https://1.brf.be/wp-content/uploads/sites/2/2015/06/CLF-1420x968.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Eine Sendung, die, wenn es sie nicht schon seit über 30 Jahren geben würde, für Ostbelgien erfunden werden müsste. Am Schnittpunkt der Kulturen stellt der BRF französische Chansons, deutschsprachige Lieder und internationale Folk- und Worldmusic vor. Montag, 20 - 21 Uhr.</itunes:summary>
+    <item>
+      <title>Chansons, Lieder und Folk: 14. Dezember</title>
+      <link>https://1.brf.be/sendungen/chansons/1234213/</link>
+      <description>Mit Maaru Will.</description>
+      <content:encoded>&lt;p&gt;Maaru Will&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://1.brf.be/sendungen/chansons/1234213/</guid>
+      <enclosure url="https://streaming2.brf.be/audio/2026/51/a774f7a81a1e91d9464490c65dc4ce64.mp3" length="59912954" type="audio/mpeg"/>
+      <pubDate>Mon, 14 Dec 2026 21:00:00 +0100</pubDate>
+      <itunes:image href="https://1.brf.be/wp-content/uploads/sites/2/2021/05/MarkusWill_ThierryCornelyBRF-600x400.jpg"/>
+    </item>
     <item>
       <title>Chansons, Lieder und Folk: Soak - Zarte Echos der Zwangsstille</title>
       <link>https://1.brf.be/sendungen/chansons/1233822/</link>
@@ -31,7 +41,7 @@
       <guid isPermaLink="false">https://1.brf.be/sendungen/chansons/1233180/</guid>
       <enclosure url="https://streaming2.brf.be/audio/2026/49/0c1fb4c33bdaad2e84c9d9303e7ff674.mp3" length="56498665" type="audio/mpeg"/>
       <pubDate>Mon, 30 Nov 2026 21:00:00 +0100</pubDate>
-      <itunes:image href="https://1.brf.be/wp-content/uploads/sites/2/2026/12/sian-pottok-1marina-viguier-600x400.jpg"/>
+      <itunes:image href="https://1.brf.be/wp-content/uploads/sites/2/2026/12/sian-pottok-1marina-viguier-540x360.jpg"/>
     </item>
     <item>
       <title>Chansons, Lieder und Folk: Jake Bugg - mit akustischer Klarheit zurück zu den Anfängen</title>
