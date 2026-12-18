@@ -8,12 +8,22 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>de</language>
-    <lastBuildDate>Wed, 16 Dec 2026 18:54:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:35:31 +0000</lastBuildDate>
     <itunes:author>BRF1</itunes:author>
     <itunes:category text="Music"/>
     <itunes:image href="https://1.brf.be/wp-content/uploads/sites/2/2021/05/rockmonsieur_motiv-1420x968.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Rock Monsieur präsentiert Musik vom Tellerrand: schräg gebürstet oder melancholisch offen getragen, düster treibend oder gepflegt verzweifelnd, geschüttelt und gerührt. Jede Woche neue Alben, alter Kram und andere potentielle Ohrschmeichler. Der BRF1-Grenzpendler zwischen Alternative, Post, Indie, Experimental und allem, was ihm sonst noch so über den Weg läuft. Immer mit wachsamem Blick auf die belgische Musikszene. Moderation: Volker Krings, Roger Pint. Donnerstag, 20 - 21 Uhr.</itunes:summary>
+    <item>
+      <title>Rock Monsieur - 17. Dezember</title>
+      <link>https://1.brf.be/sendungen/rock-monsieur/1234428/</link>
+      <description>Mit Volker Krings.</description>
+      <content:encoded>&lt;p&gt;Heute gibt es den zweiten Teil Best of Rock Monsieur 2026. Wie immer unvollständig und streng subjektiv.&lt;/p&gt;&lt;p&gt;Mit dabei sind unter anderem Tramhaus, Father John Misty, Motorpsycho, Ulrika Spacek (Foto), Greg Freeman und Mono.&lt;/p&gt;&lt;p&gt;Volker Krings&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://1.brf.be/sendungen/rock-monsieur/1234428/</guid>
+      <enclosure url="https://streaming2.brf.be/audio/2026/51/4760d804c7749d4a0500578b06f30b7e.mp3" length="55650348" type="audio/mpeg"/>
+      <pubDate>Thu, 17 Dec 2026 21:00:00 +0100</pubDate>
+      <itunes:image href="https://1.brf.be/wp-content/uploads/sites/2/2026/01/ulrikaspacekanya-broido-600x400.jpg"/>
+    </item>
     <item>
       <title>Rock Monsieur - 10. Dezember</title>
       <link>https://1.brf.be/sendungen/rock-monsieur/1233956/</link>
@@ -31,7 +41,7 @@
       <guid isPermaLink="false">https://1.brf.be/sendungen/rock-monsieur/1233536/</guid>
       <enclosure url="https://streaming2.brf.be/audio/2026/49/4562b9300c8e4363ff328c8bf0c7ca73.mp3" length="57187735" type="audio/mpeg"/>
       <pubDate>Thu, 03 Dec 2026 21:00:00 +0100</pubDate>
-      <itunes:image href="https://1.brf.be/wp-content/uploads/sites/2/2024/09/rogerpintrmojulienclaessenbrf-600x400.jpg"/>
+      <itunes:image href="https://1.brf.be/wp-content/uploads/sites/2/2024/09/rogerpintrmojulienclaessenbrf-540x360.jpg"/>
     </item>
     <item>
       <title>Rock Monsieur - 26. November</title>
