@@ -8,12 +8,22 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>de</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:37:21 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:00:48 +0000</lastBuildDate>
     <itunes:author>BRF1</itunes:author>
     <itunes:category text="Music"/>
     <itunes:image href="https://1.brf.be/wp-content/uploads/sites/2/2015/06/CLF-1420x968.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Eine Sendung, die, wenn es sie nicht schon seit über 30 Jahren geben würde, für Ostbelgien erfunden werden müsste. Am Schnittpunkt der Kulturen stellt der BRF französische Chansons, deutschsprachige Lieder und internationale Folk- und Worldmusic vor. Montag, 20 - 21 Uhr.</itunes:summary>
+    <item>
+      <title>Chansons, Lieder und Folk: Belle Grand Fille – Schweben im französischen Folk des 15. Jahrhunderts</title>
+      <link>https://1.brf.be/sendungen/chansons/1234700/</link>
+      <description>Auf "Noël nouvelet, vol. 2" holt die aus Québec stammende Jazzsängerin Anne-Sophie Doré-Coulombe mittelalterliche Cantiques in die Welt des modernen Indie-Folk – live eingespielt in einem Take, in einem Raum.</description>
+      <content:encoded>&lt;p&gt;Geschulte Jazz-Phrasierung trifft auf fünfhundert Jahre alte Volkspoesie: Die am Lac Saint-Jean aufgewachsene und in Montréal ausgebildete Sängerin Anne-Sophie Doré-Coulombe macht unter dem Namen Belle Grand Fille aus mittelalterlichen Weihnachtsliedern federleichte Kammer-Chansons. Schon der Bandname spielt im Québec-Französischen mit einer feinen Doppeldeutigkeit: Ohne das stumme &amp;quot;e&amp;quot; pendelt er zwischen grande fille (großes Mädchen) und grand-fille (Enkelin). Mit Respekt vor der Überlieferung und mit spielerischer Freiheit entlockt sie Noëls des 15. und 16. Jahrhunderts eine ergreifende und lebendige Nähe und verwandelt französische Sakral- und Hirtenlieder mit ihrer nuancierten, unpathetischen Stimme zu zeitgenössischer Kunst.&lt;/p&gt;&lt;p&gt;&amp;quot;Noël nouvelet, vol. 2&amp;quot; von Belle Grand Fille ist erschienen bei Let Artists Be (LABE).&lt;/p&gt;&lt;p&gt;Außerdem in dieser Sendung:&lt;/p&gt;&lt;p&gt;Gregor Hägele: Der junge Songwriter aus Pforzheim gibt dem deutschen Weihnachtslied mit Bläsern, Ironie und gewieften Pop-Arrangements einen frischen Dreh (&amp;quot;Weihnachtslieder&amp;quot;, Gregor Hägele)&lt;/p&gt;&lt;p&gt;Sierra Hull: Die mehrfach ausgezeichnete US-Mandolinistin verwandelt alte Krippenlieder in akustische Kleinode (&amp;quot;Holiday Favorites, Vol. 1.5&amp;quot;, Sierra Hull)&lt;/p&gt;&lt;p&gt;The Infamous Stringdusters: Das Quintett aus Nashville liefert auf dem zweiten Teil seiner Weihnachtsreihe virtuoses Saitenhandwerk ohne Schlagzeug (&amp;quot;Dust The Halls, Vol. 2&amp;quot;, Americana Vibes)&lt;/p&gt;&lt;p&gt;Alanis Morissette: Erstes Weihnachtsalbum der kanadischen Rock-Ikone – eigenwillig gemischt aus Folk, Country, Gospel – mit Brandi Carlile, Steve Martin und dem queeren britischen Chor Trans Voices (&amp;quot;Good Weather For Immaculate Conception&amp;quot;, Epiphany Music)&lt;/p&gt;&lt;p&gt;+ neue Weihnachtslieder von Kate Nash, Sufjan Stevens, Norah Jones &amp;amp; Chris Stapleton, Brògeal &amp;amp; Rianne Downey, Midland und Kelly Boesch&lt;/p&gt;&lt;p&gt;Maaru Will&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://1.brf.be/sendungen/chansons/1234700/</guid>
+      <enclosure url="https://streaming2.brf.be/audio/2026/52/e6b354a3f9048b6e852af7bcf07187e4.mp3" length="59297506" type="audio/mpeg"/>
+      <pubDate>Mon, 21 Dec 2026 21:00:00 +0100</pubDate>
+      <itunes:image href="https://1.brf.be/wp-content/uploads/sites/2/2026/12/belle-grande-fille-ortf7xo8qr5okdht9j-636x348.jpg"/>
+    </item>
     <item>
       <title>Chansons, Lieder und Folk: Felix Meyer &amp; project île – Lachend gegen die Resignation</title>
       <link>https://1.brf.be/sendungen/chansons/1234213/</link>
