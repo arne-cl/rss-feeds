@@ -8,12 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>de</language>
-    <lastBuildDate>Thu, 24 Dec 2026 10:00:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:12:42 +0000</lastBuildDate>
     <itunes:author>rbb24</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://www.rbb-online.de/content/dam/rbb/rbb/fernsehen/kowalski_und_schmidt/2020/07_2020/KOW_KOW-Making-of-Polen-update-uv_47702376__10-00-53-14.jpg.jpg/size=1280x720.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Polen Update: aktuelle Nachrichten und Trends aus dem Nachbarland – die Videos der rbb|24-Reihe.</itunes:summary>
+    <item>
+      <title>Polnische Weihnacht ist Weltkulturerbe</title>
+      <link>https://www.rbb24.de/panorama/av/av24/video-polen-update-weihnachtsfest-kulturerbe.html</link>
+      <description>Zwölf Gerichte, Karpfen und ein freier Platz für den unerwarteten Gast: Das ist Wigilia, der polnische Heiligabend. Die Bräuche bringen die Menschen zusammen. Seit dem 1. Dezember gehört die Tradition zum UNESCO-Weltkulturerbe.</description>
+      <guid isPermaLink="false">https://www.rbb24.de/panorama/av/av24/video-polen-update-weihnachtsfest-kulturerbe.html</guid>
+      <enclosure url="https://rbb-progressive.ard-mcdn.de/content/c8/ef/c8eff95f-4f10-4927-8b00-b083d83e74d0/c8eff95f-4f10-4927-8b00-b083d83e74d0_9zu16-sm1280.mp4" length="25849212" type="video/mp4"/>
+      <pubDate>Thu, 24 Dec 2026 15:14:48 +0100</pubDate>
+      <itunes:image href="https://www.rbb-online.de/content/dam/rbb/rbb/rbb24/2026/2026_12/rbb-reporter/Karpfen2.jpg.jpg/size=1280x720.jpg"/>
+    </item>
     <item>
       <title>Wisente in der Falle</title>
       <link>https://www.rbb24.de/panorama/av/av24/video-polen-update-wisente-schlamm-versunken-westpommern.html</link>
